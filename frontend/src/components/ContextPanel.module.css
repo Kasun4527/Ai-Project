@@ -1,0 +1,104 @@
+.panel {
+  margin-top: var(--space-3);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(45, 212, 191, 0.15);
+  overflow: hidden;
+}
+
+.toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent-teal);
+  background: rgba(45, 212, 191, 0.05);
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--transition);
+}
+
+.toggle:hover {
+  background: rgba(45, 212, 191, 0.1);
+}
+
+.toggleIcon {
+  font-style: normal;
+}
+
+.docList {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: var(--border);
+  animation: slideDown 0.25s ease;
+}
+
+.docCard {
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.docHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.docIndex {
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-full);
+  background: rgba(45,212,191,0.15);
+  color: var(--accent-teal);
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.docSource {
+  flex: 1;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.docScore {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-teal);
+  font-family: var(--font-mono), monospace;
+}
+
+.scoreBar {
+  height: 3px;
+  border-radius: var(--radius-full);
+  background: var(--bg-tertiary);
+  overflow: hidden;
+}
+
+.scoreBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-teal), var(--accent-gold));
+  border-radius: var(--radius-full);
+  transition: width 0.5s ease;
+}
+
+.docText {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  font-family: var(--font-mono), monospace;
+}
